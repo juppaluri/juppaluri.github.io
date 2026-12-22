@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - CNAME
+    - .nojekyll
 
 # Meta
 description-meta: "Jayanth Uppaluri: PhD candidate in Public Policy (Politics and Institutions) at Harvard Kennedy School"
